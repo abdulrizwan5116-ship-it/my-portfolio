@@ -47,13 +47,13 @@ class Skill {
 
 class PortfolioData {
   // Personal Info
-  static const String name  = 'Alex Johnson';
+  static const String name  = 'Rizwan';
   static const String title = 'Flutter Developer & UI Designer';
   static const String intro =
       'I build beautiful, cross-platform apps using Flutter. '
       'Passionate about clean code, great UX, and open source.';
   static const String aboutMe =
-      "Hi! I'm Alex, a software developer with 3 years of experience building "
+      "Hi! I'm Rizwan, a software developer with 3 years of experience building "
       'mobile and web applications. I love solving real problems through elegant '
       'code and intuitive design. When I\'m not coding, you\'ll find me hiking '
       'or experimenting with new frameworks.';
