@@ -1,0 +1,9 @@
+# Query: Alex Johnson
+# ContextLines: 1
+
+1 result - 1 file
+
+lib\models\portfolio_data.dart:
+  49    // Personal Info
+  50:   static const String name  = 'Alex Johns';
+  51    static const String title = 'Flutter Developer & UI Designer';

@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "public": "build/web",
+    "site":"flutter-day3-41505",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
