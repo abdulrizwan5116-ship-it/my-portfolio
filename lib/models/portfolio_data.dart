@@ -47,7 +47,7 @@ class Skill {
 
 class PortfolioData {
   // Personal Info
-  static const String name  = 'Rizwan';
+  static const String name  = 'Abdul Rizwan';
   static const String title = 'Flutter Developer & UI Designer';
   static const String intro =
       'I build beautiful, cross-platform apps using Flutter. '
@@ -59,71 +59,45 @@ class PortfolioData {
       'or experimenting with new frameworks.';
 
   // Education
-  static const String degree         = 'B.Sc. Computer Science';
-  static const String university     = 'State University of Technology';
+  static const String degree         = 'B.Tech Computer Science';
+  static const String university     = 'Abdul Kalam Technology';
   static const String graduationYear = '2021';
 
   // Contact
-  static const String email    = 'dev.aneess@gmail.com';
-  static const String phone    = '+91 xxxxxxxxxx';
+  static const String email    = 'abdulrizwan5116@gmail.com';
+  static const String phone    = '9633386101';
   static const String linkedin = 'linkedin.com/in/aneesan';
-  static const String github   = 'github.com/erTesla';
+  static const String github   = 'github.com/abdulrizwan5116-ship-it';
 
   // Skills
   static const List<Skill> skills = [
     Skill(name: 'Flutter',      category: 'Mobile'),
     Skill(name: 'Dart',         category: 'Mobile'),
-    Skill(name: 'Firebase',     category: 'Backend'),
-    Skill(name: 'REST APIs',    category: 'Backend'),
-    Skill(name: 'React',        category: 'Web'),
-    Skill(name: 'HTML & CSS',   category: 'Web'),
-    Skill(name: 'Git & GitHub', category: 'Tools'),
-    Skill(name: 'Figma',        category: 'Design'),
+    Skill(name: 'Python',       category: 'Backend'),
+    Skill(name: 'AI/ML',        category: 'Data Science'),
+    Skill(name: 'UI Design',    category: 'Design'),
+    Skill(name: 'Git',          category: 'Tools'),
   ];
 
   // Projects
   static const List<Project> projects = [
     Project(
-      title: 'TaskFlow',
-      description: 'A productivity app with task boards, reminders, and team '
-          'collaboration built with Flutter and Firebase.',
-      technologies: ['Flutter', 'Firebase', 'Hive'],
-      imageLabel: 'TaskFlow',
+      title: 'Advanced Python Programming',
+      description: 'A project focused on automation, data processing, and backend scripting using Python.',
+      technologies: ['Python', 'Pandas', 'Flask'],
+      imageLabel: 'Python',
     ),
     Project(
-      title: 'WeatherNow',
-      description: 'A real-time weather app that fetches data from OpenWeather '
-          'API and displays animated forecasts.',
-      technologies: ['Flutter', 'REST API', 'Provider'],
-      imageLabel: 'WeatherNow',
+      title: 'Flutter UI Designing',
+      description: 'Designed polished Flutter interfaces with responsive layouts, animations, and reusable widget patterns.',
+      technologies: ['Flutter', 'Dart', 'Figma'],
+      imageLabel: 'Flutter UI',
     ),
     Project(
-      title: 'ShopLite',
-      description: 'A lightweight e-commerce app with product listings, cart, '
-          'and a mock checkout flow.',
-      technologies: ['Flutter', 'Dart', 'SQLite'],
-      imageLabel: 'ShopLite',
-    ),
-    Project(
-      title: 'Portfolio Website',
-      description: 'This very portfolio! Built with Flutter Web as a '
-          'single-page application with smooth scrolling.',
-      technologies: ['Flutter Web', 'Dart'],
-      imageLabel: 'Portfolio',
-    ),
-    Project(
-      title: 'FitTrack',
-      description: 'A fitness tracker that logs workouts, visualises progress '
-          'with charts, and sends daily reminders.',
-      technologies: ['Flutter', 'Firebase', 'fl_chart'],
-      imageLabel: 'FitTrack',
-    ),
-    Project(
-      title: 'NewsReader',
-      description: 'An RSS and news aggregator with category filters, '
-          'bookmarks, and offline reading support.',
-      technologies: ['Flutter', 'REST API', 'Bloc'],
-      imageLabel: 'NewsReader',
+      title: 'AIML',
+      description: 'Built AI/ML prototypes for classification, prediction, and conversational interfaces using Python.',
+      technologies: ['Python', 'TensorFlow', 'scikit-learn'],
+      imageLabel: 'AIML',
     ),
   ];
 

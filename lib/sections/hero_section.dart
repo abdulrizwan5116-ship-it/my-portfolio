@@ -30,19 +30,51 @@ class HeroSection extends StatelessWidget {
     final bool isDesktop = screenWidth >= 800; // Breakpoint: 800px
 
     return Container(
-      // ── Background colour of the hero ─────────────────────────────────────
-      // Students: try a gradient with BoxDecoration instead!
-      color: Colors.blueGrey.shade50,
-
-      // Padding: more horizontal space on desktop, less on mobile.
-      padding: EdgeInsets.symmetric(
-        horizontal: isDesktop ? 80 : 24,
-        vertical: 80,
+      width: double.infinity,
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          colors: [Colors.blue.shade900, Colors.blue.shade500],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
       ),
-
-      child: isDesktop
-          ? _buildDesktopLayout(context)
-          : _buildMobileLayout(context),
+      child: Stack(
+        children: [
+          Positioned(
+            top: -40,
+            right: -40,
+            child: Container(
+              width: 180,
+              height: 180,
+              decoration: const BoxDecoration(
+                color: Colors.white24,
+                shape: BoxShape.circle,
+              ),
+            ),
+          ),
+          Positioned(
+            bottom: -50,
+            left: -30,
+            child: Container(
+              width: 220,
+              height: 220,
+              decoration: const BoxDecoration(
+                color: Colors.white10,
+                shape: BoxShape.circle,
+              ),
+            ),
+          ),
+          Padding(
+            padding: EdgeInsets.symmetric(
+              horizontal: isDesktop ? 80 : 24,
+              vertical: 80,
+            ),
+            child: isDesktop
+                ? _buildDesktopLayout(context)
+                : _buildMobileLayout(context),
+          ),
+        ],
+      ),
     );
   }
 
@@ -75,7 +107,7 @@ class HeroSection extends StatelessWidget {
     // Students: replace with CircleAvatar(backgroundImage: ...) to add a real photo.
     return CircleAvatar(
       radius: 100,
-      backgroundColor: Colors.blueGrey.shade200,
+      backgroundColor: Colors.blue.shade300,
       child: const Icon(Icons.person, size: 100, color: Colors.white),
     );
   }
@@ -92,7 +124,7 @@ class HeroSection extends StatelessWidget {
           style: const TextStyle(
             fontSize: 40,
             fontWeight: FontWeight.bold,
-            color: Colors.black87,
+            color: Colors.white,
           ),
         ),
 
@@ -103,7 +135,7 @@ class HeroSection extends StatelessWidget {
           PortfolioData.title,
           style: TextStyle(
             fontSize: 20,
-            color: Colors.blueGrey.shade700,
+            color: Colors.white70,
           ),
         ),
 
@@ -114,7 +146,7 @@ class HeroSection extends StatelessWidget {
           PortfolioData.intro,
           style: const TextStyle(
             fontSize: 16,
-            color: Colors.black54,
+            color: Colors.white70,
             height: 1.6,
           ),
         ),
@@ -131,8 +163,8 @@ class HeroSection extends StatelessWidget {
             ElevatedButton(
               onPressed: () => _scrollToSection('projects'),
               style: ElevatedButton.styleFrom(
-                backgroundColor: Colors.blueGrey.shade700,
-                foregroundColor: Colors.white,
+                backgroundColor: Colors.white,
+                foregroundColor: Colors.blue.shade900,
                 padding: const EdgeInsets.symmetric(
                     horizontal: 28, vertical: 16),
               ),
@@ -143,6 +175,8 @@ class HeroSection extends StatelessWidget {
             OutlinedButton(
               onPressed: () => _scrollToSection('contact'),
               style: OutlinedButton.styleFrom(
+                foregroundColor: Colors.white,
+                side: const BorderSide(color: Colors.white70),
                 padding: const EdgeInsets.symmetric(
                     horizontal: 28, vertical: 16),
               ),

@@ -27,7 +27,7 @@ class ContactSection extends StatelessWidget {
     final bool isDesktop = MediaQuery.of(context).size.width >= 800;
 
     return Container(
-      color: Colors.blueGrey.shade50,
+      color: Colors.blue.shade50,
       padding: EdgeInsets.symmetric(
         horizontal: isDesktop ? 80 : 24,
         vertical: 60,
@@ -106,7 +106,7 @@ class ContactSection extends StatelessWidget {
           child: Row(
             children: [
               // Icon
-              Icon(icon, color: Colors.blueGrey.shade600, size: 22),
+              Icon(icon, color: Colors.blue.shade700, size: 22),
               const SizedBox(width: 16),
 
               // Label (fixed width so values line up)
@@ -126,7 +126,7 @@ class ContactSection extends StatelessWidget {
                 child: Text(
                   value,
                   style: TextStyle(
-                    color: Colors.blueGrey.shade700,
+                    color: Colors.blue.shade700,
                     decoration: TextDecoration.underline,
                   ),
                 ),

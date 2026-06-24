@@ -43,9 +43,21 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       // Global theme — students can change the seed color to personalise the app.
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blueGrey),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
         useMaterial3: true,
-        // Default text theme for the whole app
+        scaffoldBackgroundColor: Colors.white,
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Colors.white,
+          foregroundColor: Colors.black87,
+          elevation: 1,
+        ),
+        cardTheme: const CardThemeData(
+          color: Colors.white,
+          elevation: 2,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.all(Radius.circular(12)),
+          ),
+        ),
         textTheme: const TextTheme(
           bodyMedium: TextStyle(fontFamily: 'Roboto'),
         ),
@@ -197,7 +209,7 @@ class _NavButton extends StatelessWidget {
       onPressed: onTap,
       child: Text(
         label,
-        style: const TextStyle(color: Colors.black87),
+        style: TextStyle(color: Colors.indigo.shade900),
       ),
     );
   }

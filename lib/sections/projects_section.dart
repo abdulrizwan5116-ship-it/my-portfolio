@@ -23,8 +23,8 @@ class ProjectsSection extends StatelessWidget {
     final bool isDesktop = MediaQuery.of(context).size.width >= 800;
 
     return Container(
-      // Slightly off-white background to visually separate from other sections
-      color: Colors.grey.shade50,
+      // Standard white project section background for a cleaner layout.
+      color: Colors.white,
       padding: EdgeInsets.symmetric(
         horizontal: isDesktop ? 80 : 24,
         vertical: 60,
@@ -33,6 +33,11 @@ class ProjectsSection extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const SectionTitle(text: 'Projects'),
+        const Text(
+          'Selected work showing UI design, Python automation, and AI/ML prototypes.',
+          style: TextStyle(fontSize: 15, color: Colors.black54, height: 1.6),
+        ),
+        const SizedBox(height: 24),
 
           // ── Responsive Grid ──────────────────────────────────────────────
           // LayoutBuilder provides the BoxConstraints of its parent,

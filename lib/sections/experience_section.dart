@@ -63,7 +63,7 @@ class ExperienceSection extends StatelessWidget {
                   width: 16,
                   height: 16,
                   decoration: const BoxDecoration(
-                    color: Colors.blueGrey,
+                    color: Colors.blue,
                     shape: BoxShape.circle,
                   ),
                 ),
@@ -72,7 +72,7 @@ class ExperienceSection extends StatelessWidget {
                   Expanded(
                     child: Container(
                       width: 2,
-                      color: Colors.blueGrey.shade100,
+                      color: Colors.blue.shade100,
                     ),
                   ),
               ],
@@ -101,7 +101,7 @@ class ExperienceSection extends StatelessWidget {
                     exp.company,
                     style: TextStyle(
                       fontSize: 15,
-                      color: Colors.blueGrey.shade700,
+                      color: Colors.blue.shade700,
                       fontWeight: FontWeight.w500,
                     ),
                   ),
@@ -112,13 +112,13 @@ class ExperienceSection extends StatelessWidget {
                     padding: const EdgeInsets.symmetric(
                         horizontal: 10, vertical: 4),
                     decoration: BoxDecoration(
-                      color: Colors.blueGrey.shade50,
+                      color: Colors.blue.shade50,
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Text(
                       exp.duration,
                       style: const TextStyle(
-                          fontSize: 12, color: Colors.blueGrey),
+                          fontSize: 12, color: Colors.blue),
                     ),
                   ),
                   const SizedBox(height: 10),

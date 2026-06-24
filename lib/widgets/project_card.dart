@@ -19,37 +19,76 @@ class ProjectCard extends StatelessWidget {
   Widget build(BuildContext context) {
     // Card adds a white background with a subtle shadow (elevation).
     return Card(
-      elevation: 2,
-      // ClipRRect clips the card's children to its rounded corners.
+      elevation: 4,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(20),
+      ),
       child: ClipRRect(
-        borderRadius: BorderRadius.circular(4),
+        borderRadius: BorderRadius.circular(20),
         child: Column(
           // crossAxisAlignment.start aligns all children to the left edge.
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             // ── Image Placeholder ────────────────────────────────────────
             // In a real app this would be an Image.network() or Image.asset().
-            // For now it's a coloured box with the project name as a label.
             Container(
-              height: 140,
+              height: 180,
               width: double.infinity, // Fill the full card width
-              color: Colors.blueGrey.shade100,
-              child: Center(
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    const Icon(Icons.image_outlined,
-                        size: 40, color: Colors.blueGrey),
-                    const SizedBox(height: 8),
-                    Text(
-                      project.imageLabel,
-                      style: const TextStyle(
-                        color: Colors.blueGrey,
-                        fontWeight: FontWeight.w600,
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  colors: [Colors.blue.shade700, Colors.blue.shade500],
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                ),
+              ),
+              child: Stack(
+                children: [
+                  Positioned(
+                    right: 16,
+                    top: 16,
+                    child: Opacity(
+                      opacity: 0.18,
+                      child: Icon(
+                        _projectIcon(project.title),
+                        size: 88,
+                        color: Colors.white,
                       ),
                     ),
-                  ],
-                ),
+                  ),
+                  Positioned(
+                    left: 20,
+                    bottom: 20,
+                    child: Container(
+                      width: 100,
+                      height: 100,
+                      decoration: BoxDecoration(
+                        color: Colors.white24,
+                        shape: BoxShape.circle,
+                      ),
+                    ),
+                  ),
+                  Center(
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Icon(
+                          _projectIcon(project.title),
+                          size: 40,
+                          color: Colors.white,
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          project.imageLabel,
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontWeight: FontWeight.w700,
+                            letterSpacing: 0.5,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
               ),
             ),
 
@@ -93,9 +132,9 @@ class ProjectCard extends StatelessWidget {
                       return Chip(
                         label: Text(
                           tech,
-                          style: const TextStyle(fontSize: 12),
+                          style: const TextStyle(fontSize: 12, color: Colors.blue),
                         ),
-                        backgroundColor: Colors.blueGrey.shade50,
+                        backgroundColor: Colors.blue.shade100,
                         padding: EdgeInsets.zero,
                         materialTapTargetSize:
                             MaterialTapTargetSize.shrinkWrap,
@@ -110,4 +149,16 @@ class ProjectCard extends StatelessWidget {
       ),
     );
   }
-}
+  IconData _projectIcon(String title) {
+    final lower = title.toLowerCase();
+    if (lower.contains('python')) {
+      return Icons.code;
+    }
+    if (lower.contains('flutter')) {
+      return Icons.phone_android;
+    }
+    if (lower.contains('aiml') || lower.contains('ml')) {
+      return Icons.smart_toy;
+    }
+    return Icons.work_outline;
+  }}
